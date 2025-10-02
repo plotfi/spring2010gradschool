@@ -1,0 +1,1460 @@
+Archive member included because of file (symbol)
+
+c:/devkitPro/libnds/lib\libnds9.a(console.o)
+                              main.o (consoleDemoInit)
+c:/devkitPro/libnds/lib\libnds9.a(touch.o)
+                              main.o (touchRead)
+c:/devkitPro/libnds/lib\libnds9.a(initSystem.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb/ds_arm9_crt0.o (initSystem)
+c:/devkitPro/libnds/lib\libnds9.a(fifosystem.o)
+                              c:/devkitPro/libnds/lib\libnds9.a(initSystem.o) (fifoSetValue32Handler)
+c:/devkitPro/libnds/lib\libnds9.a(interrupts.o)
+                              main.o (irqSet)
+c:/devkitPro/libnds/lib\libnds9.a(libnds_exit.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb/ds_arm9_crt0.o (__libnds_exit)
+c:/devkitPro/libnds/lib\libnds9.a(mpu_setup.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb/ds_arm9_crt0.o (__libnds_mpu_setup)
+c:/devkitPro/libnds/lib\libnds9.a(biosCalls.o)
+                              c:/devkitPro/libnds/lib\libnds9.a(fifosystem.o) (swiIntrWait)
+c:/devkitPro/libnds/lib\libnds9.a(debugprint.o)
+                              c:/devkitPro/libnds/lib\libnds9.a(console.o) (nocashMessage)
+c:/devkitPro/libnds/lib\libnds9.a(interruptDispatcher.o)
+                              c:/devkitPro/libnds/lib\libnds9.a(interrupts.o) (IntrMain)
+c:/devkitPro/libnds/lib\libnds9.a(swiSoftReset.o)
+                              c:/devkitPro/libnds/lib\libnds9.a(fifosystem.o) (swiSoftReset)
+c:/devkitPro/libnds/lib\libnds9.a(default_font.bin.o)
+                              c:/devkitPro/libnds/lib\libnds9.a(console.o) (default_font_bin)
+c:/devkitPro/libnds/lib\libnds9.a(background.o)
+                              c:/devkitPro/libnds/lib\libnds9.a(console.o) (bgState)
+c:/devkitPro/libnds/lib\libnds9.a(system.o)
+                              c:/devkitPro/libnds/lib\libnds9.a(libnds_exit.o) (powerOn)
+c:/devkitPro/libnds/lib\libnds9.a(trig.o)
+                              c:/devkitPro/libnds/lib\libnds9.a(background.o) (sinLerp)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-bsearch.o)
+                              c:/devkitPro/libnds/lib\libnds9.a(trig.o) (bsearch)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-impure.o)
+                              c:/devkitPro/libnds/lib\libnds9.a(console.o) (_impure_ptr)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-init.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb/ds_arm9_crt0.o (__libc_init_array)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-iprintf.o)
+                              main.o (iprintf)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-memcpy.o)
+                              c:/devkitPro/libnds/lib\libnds9.a(console.o) (memcpy)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-memset.o)
+                              c:/devkitPro/libnds/lib\libnds9.a(background.o) (memset)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-setvbuf.o)
+                              c:/devkitPro/libnds/lib\libnds9.a(console.o) (setvbuf)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-siscanf.o)
+                              c:/devkitPro/libnds/lib\libnds9.a(console.o) (siscanf)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-stdio.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-siscanf.o) (__seofread)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strlen.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-siscanf.o) (strlen)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-svfiscanf.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-siscanf.o) (__ssvfiscanf_r)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-ungetc.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-svfiscanf.o) (__submore)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-vfiprintf.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-iprintf.o) (_vfiprintf_r)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wcrtomb.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-vfiprintf.o) (_wcrtomb_r)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wcsrtombs.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-vfiprintf.o) (_wcsrtombs_r)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wctomb_r.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wcrtomb.o) (__wctomb)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wsetup.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-vfiprintf.o) (__swsetup_r)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-ctype_.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-svfiscanf.o) (__ctype_ptr__)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fflush.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-setvbuf.o) (_fflush_r)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-findfp.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-svfiscanf.o) (__sfp_lock_acquire)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fputwc.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-vfiprintf.o) (_fputwc_r)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-freer.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-setvbuf.o) (_free_r)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fvwrite.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-vfiprintf.o) (__sfvwrite_r)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fwalk.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-findfp.o) (_fwalk)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-iswspace.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-svfiscanf.o) (iswspace)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-jp2uc.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-iswspace.o) (_jp2uc)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-locale.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-svfiscanf.o) (__mb_cur_max)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-makebuf.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wsetup.o) (__smakebuf_r)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-malloc.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-setvbuf.o) (malloc)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-mallocr.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-freer.o) (__malloc_av_)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-mbrtowc.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-svfiscanf.o) (_mbrtowc_r)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-mbtowc_r.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-svfiscanf.o) (__mbtowc)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-memchr.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-vfiprintf.o) (memchr)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-memmove.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fvwrite.o) (memmove)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-mlock.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-freer.o) (__malloc_lock)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-reallocr.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-ungetc.o) (_realloc_r)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-sccl.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-svfiscanf.o) (__sccl)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strcasecmp.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-locale.o) (strcasecmp)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strcat.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-locale.o) (strcat)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strchr.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-locale.o) (strchr)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strcmp.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-jp2uc.o) (strcmp)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strcpy.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-locale.o) (strcpy)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strlcpy.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-locale.o) (strlcpy)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strncasecmp.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-locale.o) (strncasecmp)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strncmp.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-locale.o) (strncmp)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strncpy.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-locale.o) (strncpy)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strtol.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-svfiscanf.o) (_strtol_r)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strtoul.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-svfiscanf.o) (_strtoul_r)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wbuf.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fputwc.o) (__swbuf_r)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wcsnrtombs.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wcsrtombs.o) (_wcsnrtombs_r)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fclose.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-findfp.o) (fclose)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-getenv_r.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-locale.o) (_getenv_r)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-environ.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-getenv_r.o) (environ)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-envlock.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-getenv_r.o) (__env_lock)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(iosupport.o)
+                              c:/devkitPro/libnds/lib\libnds9.a(console.o) (devoptab_list)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(close.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-stdio.o) (_close_r)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(fstat.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-makebuf.o) (_fstat_r)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(isatty.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-makebuf.o) (_isatty_r)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(lseek.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-stdio.o) (_lseek_r)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(read.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-stdio.o) (_read_r)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(sbrk.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-freer.o) (_sbrk_r)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(times.o)
+                              c:/devkitPro/libnds/lib\libnds9.a(initSystem.o) (punixTime)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(write.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-stdio.o) (_write_r)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(malloc_vars.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb/ds_arm9_crt0.o (fake_heap_end)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(build_argv.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb/ds_arm9_crt0.o (build_argv)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(syscall_support.o)
+                              c:/devkitPro/libnds/lib\libnds9.a(initSystem.o) (__syscalls)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(handle_manager.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(close.o) (__get_handle)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb\libgcc.a(_udivsi3.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-svfiscanf.o) (__aeabi_uidiv)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb\libgcc.a(_dvmd_tls.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb\libgcc.a(_udivsi3.o) (__div0)
+c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-errno.o)
+                              c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(times.o) (__errno)
+
+Allocating common symbols
+Common symbol       size              file
+
+currentCopy         0x5c              c:/devkitPro/libnds/lib\libnds9.a(console.o)
+fifo_datamsg_data   0x40              c:/devkitPro/libnds/lib\libnds9.a(fifosystem.o)
+bgState             0x140             c:/devkitPro/libnds/lib\libnds9.a(background.o)
+fifo_buffer         0x800             c:/devkitPro/libnds/lib\libnds9.a(fifosystem.o)
+bgIsTextLut         0x8               c:/devkitPro/libnds/lib\libnds9.a(background.o)
+fifo_value32_func   0x40              c:/devkitPro/libnds/lib\libnds9.a(fifosystem.o)
+fifo_address_func   0x40              c:/devkitPro/libnds/lib\libnds9.a(fifosystem.o)
+fifo_value32_data   0x40              c:/devkitPro/libnds/lib\libnds9.a(fifosystem.o)
+fifo_value32_queue  0x40              c:/devkitPro/libnds/lib\libnds9.a(fifosystem.o)
+fifo_data_queue     0x40              c:/devkitPro/libnds/lib\libnds9.a(fifosystem.o)
+punixTime           0x4               c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(times.o)
+fifo_address_data   0x40              c:/devkitPro/libnds/lib\libnds9.a(fifosystem.o)
+fifo_datamsg_func   0x40              c:/devkitPro/libnds/lib\libnds9.a(fifosystem.o)
+fifo_address_queue  0x40              c:/devkitPro/libnds/lib\libnds9.a(fifosystem.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+rom              0x08000000         0x02000000
+ewram            0x02000000         0x003ff000
+dtcm             0x0b000000         0x00004000
+vectors          0x01000000         0x00000100
+itcm             0x01000100         0x00007f00
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+                0x01000000                __vectors_start = 0x1000000
+                0x01000100                __itcm_start = 0x1000100
+                0x023ff000                __ewram_end = 0x23ff000
+                0x023ff000                __eheap_end = 0x23ff000
+                0x0b000000                __dtcm_start = 0xb000000
+                0x0b004000                __dtcm_top = 0xb004000
+                0x0b003ff8                __irq_flags = (__dtcm_top - 0x8)
+                0x0b003ffc                __irq_vector = (__dtcm_top - 0x4)
+                0x0b003f00                __sp_svc = (__dtcm_top - 0x100)
+                0x0b003e00                __sp_irq = (__sp_svc - 0x100)
+                0x0b003d00                __sp_usr = (__sp_irq - 0x100)
+
+.init           0x02000000      0x23c
+                0x02000000                __text_start = .
+ *(.init)
+ .init          0x02000000      0x230 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb/ds_arm9_crt0.o
+                0x02000000                _start
+ .init          0x02000230        0x4 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crti.o
+                0x02000230                _init
+ .init          0x02000234        0x8 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crtn.o
+                0x0200023c                . = ALIGN (0x4)
+
+.plt
+ *(.plt)
+
+.text           0x02000240     0xabcc
+ *(EXCLUDE_FILE(*.itcm*) .text)
+ .text          0x02000240        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb/ds_arm9_crt0.o
+ .text          0x02000240        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crti.o
+ .text          0x02000240       0x6c c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crtbegin.o
+ .text          0x020002ac       0x8c main.o
+                0x020002ac                Vblank()
+                0x020002bc                main
+ .text          0x02000338      0xa68 c:/devkitPro/libnds/lib\libnds9.a(console.o)
+                0x02000338                consoleGetDefault
+                0x02000340                consoleSelect
+                0x020003f4                consolePrintChar
+                0x020005ac                consoleLoadFont
+                0x02000844                consoleSetFont
+                0x02000864                consoleSetWindow
+                0x02000888                consoleClear
+                0x02000898                consoleDebugInit
+                0x020008e4                consoleInit
+                0x02000a5c                consoleDemoInit
+                0x02000a9c                con_write
+                0x02000d70                nocash_write
+ .text          0x02000da0       0x4c c:/devkitPro/libnds/lib\libnds9.a(touch.o)
+                0x02000da0                touchRead
+                0x02000dc8                touchReadXY
+ .text          0x02000dec      0x10c c:/devkitPro/libnds/lib\libnds9.a(initSystem.o)
+                0x02000dec                initSystem
+ .text          0x02000ef8      0xd24 c:/devkitPro/libnds/lib\libnds9.a(fifosystem.o)
+                0x02001088                fifoSendAddress
+                0x020010c0                fifoSendValue32
+                0x02001108                fifoGetAddress
+                0x02001178                fifoSetAddressHandler
+                0x020011ec                fifoGetValue32
+                0x0200125c                fifoSetValue32Handler
+                0x020012d0                fifoCheckAddress
+                0x020012f4                fifoCheckDatamsg
+                0x02001318                fifoCheckValue32
+                0x020013e0                fifoInit
+                0x020015a0                fifoGetDatamsg
+                0x02001b08                fifoSetDatamsgHandler
+                0x02001bac                fifoSendDatamsg
+ .text          0x02001c1c      0x1cc c:/devkitPro/libnds/lib\libnds9.a(interrupts.o)
+                0x02001c1c                irqDummy
+                0x02001c20                irqSet
+                0x02001c84                irqInit
+                0x02001cd0                irqInitHandler
+                0x02001d00                irqEnable
+                0x02001d60                irqDisable
+                0x02001dc0                irqClear
+ .text          0x02001de8       0x40 c:/devkitPro/libnds/lib\libnds9.a(libnds_exit.o)
+                0x02001de8                systemErrorExit
+                0x02001dec                __libnds_exit
+ .text          0x02001e28      0x1b4 c:/devkitPro/libnds/lib\libnds9.a(mpu_setup.o)
+                0x02001e28                __libnds_mpu_setup
+                0x02001f68                memCached
+                0x02001f80                memUncached
+ *fill*         0x02001fdc        0x4 ff
+ .text          0x02001fe0       0x70 c:/devkitPro/libnds/lib\libnds9.a(biosCalls.o)
+                0x02001fe0                swiDelay
+                0x02001fe4                swiIntrWait
+                0x02001fe8                swiWaitForVBlank
+                0x02001fec                swiSleep
+                0x02001ff0                swiChangeSoundBias
+                0x02001ff4                swiDivide
+                0x02001ff8                swiRemainder
+                0x02001ffe                swiDivMod
+                0x0200200a                swiCopy
+                0x0200200e                swiFastCopy
+                0x02002012                swiSqrt
+                0x02002016                swiCRC16
+                0x0200201a                swiIsDebugger
+                0x0200201e                swiUnpackBits
+                0x02002022                swiDecompressLZSSWram
+                0x02002026                swiDecompressLZSSVram
+                0x0200202a                swiDecompressHuffman
+                0x0200202e                swiDecompressRLEWram
+                0x02002032                swiDecompressRLEVram
+                0x02002036                swiWaitForIRQ
+                0x0200203a                swiDecodeDelta8
+                0x0200203e                swiDecodeDelta16
+                0x02002042                swiSetHaltCR
+ .text          0x02002050       0x98 c:/devkitPro/libnds/lib\libnds9.a(debugprint.o)
+                0x02002050                nocashMessage
+ .text          0x020020e8        0x0 c:/devkitPro/libnds/lib\libnds9.a(interruptDispatcher.o)
+ *fill*         0x020020e8        0x8 ff
+ .text          0x020020f0       0x30 c:/devkitPro/libnds/lib\libnds9.a(swiSoftReset.o)
+                0x020020f0                swiSoftReset
+ .text          0x02002120        0x0 c:/devkitPro/libnds/lib\libnds9.a(default_font.bin.o)
+ .text          0x02002120      0x358 c:/devkitPro/libnds/lib\libnds9.a(background.o)
+                0x02002120                bgIsText
+                0x0200212c                checkIfText
+                0x0200217c                bgUpdate
+                0x02002298                bgInitSub_call
+                0x020023a8                bgInit_call
+ .text          0x02002478       0xdc c:/devkitPro/libnds/lib\libnds9.a(system.o)
+                0x02002478                ledBlink
+                0x0200248c                powerOff
+                0x020024b8                powerOn
+                0x020024e8                systemSleep
+                0x02002500                powerValueHandler
+                0x02002510                systemMsgHandler
+ .text          0x02002554      0x284 c:/devkitPro/libnds/lib\libnds9.a(trig.o)
+                0x02002554                sinLutLookup
+                0x02002590                sinLerp
+                0x0200261c                cosLerp
+                0x02002634                tanLutLookup
+                0x0200266c                tanLerp
+                0x0200270c                arcSinComp
+                0x0200273c                asinLerp
+                0x020027c0                acosLerp
+ .text          0x020027d8       0x88 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-bsearch.o)
+                0x020027d8                bsearch
+ .text          0x02002860        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-impure.o)
+ .text          0x02002860       0xc4 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-init.o)
+                0x02002860                __libc_init_array
+                0x020028d8                __libc_fini_array
+ .text          0x02002924       0x70 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-iprintf.o)
+                0x02002924                iprintf
+                0x02002960                _iprintf_r
+ .text          0x02002994       0xfc c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-memcpy.o)
+                0x02002994                memcpy
+ .text          0x02002a90      0x124 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-memset.o)
+                0x02002a90                memset
+ .text          0x02002bb4      0x174 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-setvbuf.o)
+                0x02002bb4                setvbuf
+ .text          0x02002d28      0x13c c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-siscanf.o)
+                0x02002d28                siscanf
+                0x02002dc8                _siscanf_r
+ .text          0x02002e64      0x160 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-stdio.o)
+                0x02002e64                __sread
+                0x02002eb4                __seofread
+                0x02002ed0                __swrite
+                0x02002f38                __sseek
+                0x02002f94                __sclose
+ .text          0x02002fc4       0x28 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strlen.o)
+                0x02002fc4                strlen
+ .text          0x02002fec     0x106c c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-svfiscanf.o)
+                0x02002fec                _sungetc_r
+                0x020030bc                __ssrefill_r
+                0x02003120                _sfread_r
+                0x020031cc                __ssvfiscanf_r
+ .text          0x02004058      0x25c c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-ungetc.o)
+                0x02004058                __submore
+                0x02004104                _ungetc_r
+                0x02004288                ungetc
+ .text          0x020042b4     0x113c c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-vfiprintf.o)
+                0x020042b4                __sprint_r
+                0x02004468                vfiprintf
+                0x02004498                _vfiprintf_r
+ .text          0x020053f0      0x13c c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wcrtomb.o)
+                0x020053f0                _wcrtomb_r
+                0x02005488                wcrtomb
+ .text          0x0200552c       0x7c c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wcsrtombs.o)
+                0x0200552c                _wcsrtombs_r
+                0x02005568                wcsrtombs
+ .text          0x020055a8      0x548 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wctomb_r.o)
+                0x020055a8                _wctomb_r
+                0x020055e4                __ascii_wctomb
+                0x0200562c                __utf8_wctomb
+                0x020057dc                __sjis_wctomb
+                0x020058ac                __eucjp_wctomb
+                0x020059d8                __jis_wctomb
+ .text          0x02005af0      0x13c c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wsetup.o)
+                0x02005af0                __swsetup_r
+ .text          0x02005c2c       0x20 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-ctype_.o)
+                0x02005c2c                __set_ctype
+ .text          0x02005c4c      0x27c c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fflush.o)
+                0x02005c4c                _fflush_r
+                0x02005e84                fflush
+ .text          0x02005ec8      0x374 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-findfp.o)
+                0x02005f5c                __sfmoreglue
+                0x02005fc0                __sfp
+                0x020060c0                _cleanup_r
+                0x020060e4                _cleanup
+                0x02006100                __sinit
+                0x0200618c                __sfp_lock_acquire
+                0x02006198                __sfp_lock_release
+                0x020061a4                __sinit_lock_acquire
+                0x020061b0                __sinit_lock_release
+                0x020061ec                __fp_lock_all
+                0x02006214                __fp_unlock_all
+ .text          0x0200623c      0x1f8 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fputwc.o)
+                0x02006384                _fputwc_r
+                0x020063e8                fputwc
+ .text          0x02006434      0x410 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-freer.o)
+                0x02006434                _free_r
+                0x02006728                _malloc_trim_r
+ .text          0x02006844      0x40c c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fvwrite.o)
+                0x02006844                __sfvwrite_r
+ .text          0x02006c50      0x140 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fwalk.o)
+                0x02006d2c                _fwalk
+                0x02006d5c                _fwalk_reent
+ .text          0x02006d90       0xa8 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-iswspace.o)
+                0x02006d90                iswspace
+ .text          0x02006e38      0x36c c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-jp2uc.o)
+                0x02007110                _jp2uc
+ .text          0x020071a4      0xadc c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-locale.o)
+                0x020071a4                _setlocale_r
+                0x02007bd4                __locale_charset
+                0x02007be8                __locale_msgcharset
+                0x02007bfc                __locale_cjk_lang
+                0x02007c14                _localeconv_r
+                0x02007c30                setlocale
+                0x02007c60                localeconv
+ .text          0x02007c80      0x188 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-makebuf.o)
+                0x02007c80                __smakebuf_r
+ .text          0x02007e08       0x4c c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-malloc.o)
+                0x02007e08                malloc
+                0x02007e30                free
+ .text          0x02007e54      0x834 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-mallocr.o)
+                0x02008070                _malloc_r
+ .text          0x02008688      0x150 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-mbrtowc.o)
+                0x02008688                _mbrtowc_r
+                0x0200872c                mbrtowc
+ .text          0x020087d8      0x8d8 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-mbtowc_r.o)
+                0x020087d8                _mbtowc_r
+                0x0200881c                __ascii_mbtowc
+                0x02008874                __utf8_mbtowc
+                0x02008c70                __sjis_mbtowc
+                0x02008d6c                __eucjp_mbtowc
+                0x02008ed0                __jis_mbtowc
+ .text          0x020090b0      0x120 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-memchr.o)
+                0x020090b0                memchr
+ .text          0x020091d0      0x14c c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-memmove.o)
+                0x020091d0                memmove
+ .text          0x0200931c       0x28 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-mlock.o)
+                0x0200931c                __malloc_lock
+                0x02009330                __malloc_unlock
+ .text          0x02009344      0x718 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-reallocr.o)
+                0x02009344                _realloc_r
+ .text          0x02009a5c       0x9c c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-sccl.o)
+                0x02009a5c                __sccl
+ .text          0x02009af8       0xb8 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strcasecmp.o)
+                0x02009af8                strcasecmp
+ .text          0x02009bb0       0x78 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strcat.o)
+                0x02009bb0                strcat
+ .text          0x02009c28      0x164 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strchr.o)
+                0x02009c28                strchr
+ .text          0x02009d8c       0x14 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strcmp.o)
+                0x02009d8c                strcmp
+ .text          0x02009da0       0x10 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strcpy.o)
+                0x02009da0                strcpy
+ .text          0x02009db0       0x70 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strlcpy.o)
+                0x02009db0                strlcpy
+ .text          0x02009e20       0xc4 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strncasecmp.o)
+                0x02009e20                strncasecmp
+ .text          0x02009ee4       0xe0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strncmp.o)
+                0x02009ee4                strncmp
+ .text          0x02009fc4       0xe4 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strncpy.o)
+                0x02009fc4                strncpy
+ .text          0x0200a0a8      0x1d4 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strtol.o)
+                0x0200a0a8                _strtol_r
+                0x0200a250                strtol
+ .text          0x0200a27c      0x1bc c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strtoul.o)
+                0x0200a27c                _strtoul_r
+                0x0200a40c                strtoul
+ .text          0x0200a438      0x140 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wbuf.o)
+                0x0200a438                __swbuf_r
+                0x0200a554                __swbuf
+ .text          0x0200a578      0x184 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wcsnrtombs.o)
+                0x0200a578                _wcsnrtombs_r
+                0x0200a6b8                wcsnrtombs
+ .text          0x0200a6fc       0xf8 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fclose.o)
+                0x0200a6fc                _fclose_r
+                0x0200a7cc                fclose
+ .text          0x0200a7f4       0xf0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-getenv_r.o)
+                0x0200a7f4                _findenv_r
+                0x0200a8b8                _getenv_r
+ .text          0x0200a8e4        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-environ.o)
+ .text          0x0200a8e4       0x28 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-envlock.o)
+                0x0200a8e4                __env_lock
+                0x0200a8f8                __env_unlock
+ .text          0x0200a90c      0x144 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(iosupport.o)
+                0x0200a90c                setDefaultDevice
+                0x0200a920                AddDevice
+                0x0200a99c                FindDevice
+                0x0200aa0c                GetDeviceOpTab
+                0x0200aa2c                RemoveDevice
+ .text          0x0200aa50       0x50 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(close.o)
+                0x0200aa50                _close_r
+ .text          0x0200aaa0       0x58 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(fstat.o)
+                0x0200aaa0                _fstat_r
+ .text          0x0200aaf8        0x4 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(isatty.o)
+                0x0200aaf8                _isatty_r
+ .text          0x0200aafc       0x50 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(lseek.o)
+                0x0200aafc                _lseek_r
+ .text          0x0200ab4c       0x50 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(read.o)
+                0x0200ab4c                _read_r
+ .text          0x0200ab9c       0x54 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(sbrk.o)
+                0x0200ab9c                _sbrk_r
+ .text          0x0200abf0       0x48 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(times.o)
+                0x0200abf0                _times_r
+                0x0200abf8                _gettimeofday_r
+                0x0200ac24                _times
+ .text          0x0200ac38       0x50 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(write.o)
+                0x0200ac38                _write_r
+ .text          0x0200ac88        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(malloc_vars.o)
+ .text          0x0200ac88       0x54 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(build_argv.o)
+                0x0200ac88                build_argv
+ .text          0x0200acdc        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(syscall_support.o)
+ .text          0x0200acdc       0x88 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(handle_manager.o)
+                0x0200acdc                __get_handle
+                0x0200acfc                __alloc_handle
+                0x0200ad38                __release_handle
+ .text          0x0200ad64       0x8c c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb\libgcc.a(_udivsi3.o)
+                0x0200ad64                __aeabi_uidiv
+                0x0200ad64                __udivsi3
+                0x0200ade0                __aeabi_uidivmod
+ .text          0x0200adf0        0x4 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb\libgcc.a(_dvmd_tls.o)
+                0x0200adf0                __div0
+                0x0200adf0                __aeabi_idiv0
+                0x0200adf0                __aeabi_ldiv0
+ .text          0x0200adf4       0x18 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-errno.o)
+                0x0200adf4                __errno
+ .text          0x0200ae0c        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crtend.o
+ .text          0x0200ae0c        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crtn.o
+ *(.text.*)
+ *(.stub)
+ *(.gnu.warning)
+ *(.gnu.linkonce.t*)
+ *(.glue_7)
+ .glue_7        0x00000000        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x00000000        0x0 linker stubs
+                0x0200ae0c                . = ALIGN (0x4)
+
+.vfp11_veneer   0x00000000        0x0 load address 0x0200ae0c
+ .vfp11_veneer  0x00000000        0x0 linker stubs
+
+.v4_bx          0x00000000        0x0 load address 0x0200ae0c
+ .v4_bx         0x00000000        0x0 linker stubs
+
+.fini           0x0200ae0c        0xc
+ *(.fini)
+ .fini          0x0200ae0c        0x4 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crti.o
+                0x0200ae0c                _fini
+ .fini          0x0200ae10        0x8 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crtn.o
+                0x0200ae18                __text_end = .
+
+.rodata         0x0200ae18     0x2bc0
+ *(.rodata)
+ .rodata        0x0200ae18      0x1e8 c:/devkitPro/libnds/lib\libnds9.a(console.o)
+ .rodata        0x0200b000     0x2004 c:/devkitPro/libnds/lib\libnds9.a(default_font.bin.o)
+                0x0200b000                default_font_bin
+                0x0200d000                default_font_bin_size
+                0x0200d000                default_font_bin_end
+ .rodata        0x0200d004        0x8 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-impure.o)
+                0x0200d008                _global_impure_ptr
+ .rodata        0x0200d00c      0x340 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-svfiscanf.o)
+ .rodata        0x0200d34c      0x1d0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-vfiprintf.o)
+ .rodata        0x0200d51c      0x104 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-ctype_.o)
+                0x0200d51c                _ctype_
+ .rodata        0x0200d620       0x34 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-jp2uc.o)
+ .rodata        0x0200d654      0x1fc c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-locale.o)
+ .rodata        0x0200d850        0x4 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-mbrtowc.o)
+ .rodata        0x0200d854       0x18 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-mbtowc_r.o)
+ .rodata        0x0200d86c       0x5c c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(iosupport.o)
+                0x0200d86c                dotab_stdnull
+ *all.rodata*(*)
+ *(.roda)
+ *(.rodata.*)
+ .rodata.str1.4
+                0x0200d8c8       0xba main.o
+                                 0xbc (size before relaxing)
+ *fill*         0x0200d982        0x2 ff
+ .rodata.str1.4
+                0x0200d984       0x49 c:/devkitPro/libnds/lib\libnds9.a(console.o)
+                                 0x4c (size before relaxing)
+ *fill*         0x0200d9cd        0x3 ff
+ .rodata.str1.4
+                0x0200d9d0        0x8 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(iosupport.o)
+ *(.gnu.linkonce.r*)
+                0x0200d9d8                . = ALIGN (0x4)
+
+.ARM.extab
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+                0x0200d9d8                __exidx_start = .
+
+.ARM.exidx
+ *(.ARM.exidx* .gnu.linkonce.armexidx.*)
+                0x0200d9d8                __exidx_end = .
+                0x0200d9d8                . = ALIGN (0x4)
+                0x0200d9d8                PROVIDE (__preinit_array_start, .)
+
+.preinit_array
+ *(.preinit_array)
+                0x0200d9d8                PROVIDE (__preinit_array_end, .)
+                0x0200d9d8                PROVIDE (__init_array_start, .)
+
+.init_array     0x0200d9d8        0x4
+ *(SORT(.init_array.*))
+ *(.init_array)
+ .init_array    0x0200d9d8        0x4 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crtbegin.o
+                0x0200d9dc                PROVIDE (__init_array_end, .)
+                0x0200d9dc                PROVIDE (__fini_array_start, .)
+
+.fini_array     0x0200d9dc        0x4
+ *(.fini_array)
+ .fini_array    0x0200d9dc        0x4 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crtbegin.o
+ *(SORT(.fini_array.*))
+                0x0200d9e0                PROVIDE (__fini_array_end, .)
+
+.ctors          0x0200d9e0        0x0
+ *crtbegin.o(.ctors)
+ *(EXCLUDE_FILE(*crtend.o) .ctors)
+ *(SORT(.ctors.*))
+ *(.ctors)
+                0x0200d9e0                . = ALIGN (0x4)
+
+.dtors          0x0200d9e0        0x0
+ *crtbegin.o(.dtors)
+ *(EXCLUDE_FILE(*crtend.o) .dtors)
+ *(SORT(.dtors.*))
+ *(.dtors)
+                0x0200d9e0                . = ALIGN (0x4)
+
+.eh_frame       0x0200d9e0        0x4
+ *(.eh_frame)
+ .eh_frame      0x0200d9e0        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crtbegin.o
+ .eh_frame      0x0200d9e0        0x4 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crtend.o
+                0x0200d9e4                . = ALIGN (0x4)
+
+.gcc_except_table
+                0x0200d9e4        0x0
+ *(.gcc_except_table)
+                0x0200d9e4                . = ALIGN (0x4)
+
+.jcr            0x0200d9e4        0x4
+ *(.jcr)
+ .jcr           0x0200d9e4        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crtbegin.o
+ .jcr           0x0200d9e4        0x4 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crtend.o
+
+.got
+ *(.got.plt)
+ *(.got)
+ *(.rel.got)
+
+.ewram          0x0200d9e8        0x0
+                0x0200d9e8                __ewram_start = ABSOLUTE (.)
+ *(.ewram)
+ *ewram.*(.text)
+                0x0200d9e8                . = ALIGN (0x4)
+
+.data           0x0200d9e8     0x4338
+                0x0200d9e8                __data_start = ABSOLUTE (.)
+ *(.data)
+ .data          0x0200d9e8        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb/ds_arm9_crt0.o
+ .data          0x0200d9e8        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crti.o
+ .data          0x0200d9e8        0x4 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crtbegin.o
+                0x0200d9e8                __dso_handle
+ .data          0x0200d9ec        0x0 main.o
+ .data          0x0200d9ec       0x64 c:/devkitPro/libnds/lib\libnds9.a(console.o)
+                0x0200d9ec                defaultConsole
+                0x0200da48                currentConsole
+ .data          0x0200da50        0x0 c:/devkitPro/libnds/lib\libnds9.a(touch.o)
+ .data          0x0200da50        0x0 c:/devkitPro/libnds/lib\libnds9.a(initSystem.o)
+ .data          0x0200da50       0x10 c:/devkitPro/libnds/lib\libnds9.a(fifosystem.o)
+                0x0200da50                fifo_freewords
+                0x0200da54                fifo_send_queue
+                0x0200da58                fifo_buffer_free
+                0x0200da5c                fifo_receive_queue
+ .data          0x0200da60        0x0 c:/devkitPro/libnds/lib\libnds9.a(interrupts.o)
+ .data          0x0200da60        0x0 c:/devkitPro/libnds/lib\libnds9.a(libnds_exit.o)
+ .data          0x0200da60        0x0 c:/devkitPro/libnds/lib\libnds9.a(mpu_setup.o)
+ .data          0x0200da60        0x0 c:/devkitPro/libnds/lib\libnds9.a(biosCalls.o)
+ .data          0x0200da60        0x0 c:/devkitPro/libnds/lib\libnds9.a(debugprint.o)
+ .data          0x0200da60        0x0 c:/devkitPro/libnds/lib\libnds9.a(interruptDispatcher.o)
+ .data          0x0200da60        0x0 c:/devkitPro/libnds/lib\libnds9.a(swiSoftReset.o)
+ .data          0x0200da60        0x0 c:/devkitPro/libnds/lib\libnds9.a(default_font.bin.o)
+ .data          0x0200da60       0x60 c:/devkitPro/libnds/lib\libnds9.a(background.o)
+                0x0200da60                bgScrollTable
+                0x0200da80                bgTransform
+                0x0200daa0                bgControl
+ .data          0x0200dac0        0x0 c:/devkitPro/libnds/lib\libnds9.a(system.o)
+ .data          0x0200dac0      0x308 c:/devkitPro/libnds/lib\libnds9.a(trig.o)
+                0x0200dac0                SIN_LUT
+                0x0200dbc4                TAN_LUT
+ .data          0x0200ddc8        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-bsearch.o)
+ .data          0x0200ddc8      0x430 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-impure.o)
+                0x0200e1f0                _impure_ptr
+ .data          0x0200e1f8        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-init.o)
+ .data          0x0200e1f8        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-iprintf.o)
+ .data          0x0200e1f8        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-memcpy.o)
+ .data          0x0200e1f8        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-memset.o)
+ .data          0x0200e1f8        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-setvbuf.o)
+ .data          0x0200e1f8        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-siscanf.o)
+ .data          0x0200e1f8        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-stdio.o)
+ .data          0x0200e1f8        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strlen.o)
+ .data          0x0200e1f8        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-svfiscanf.o)
+ .data          0x0200e1f8        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-ungetc.o)
+ .data          0x0200e1f8        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-vfiprintf.o)
+ .data          0x0200e1f8        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wcrtomb.o)
+ .data          0x0200e1f8        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wcsrtombs.o)
+ .data          0x0200e1f8        0x4 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wctomb_r.o)
+                0x0200e1f8                __wctomb
+ .data          0x0200e1fc        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wsetup.o)
+ .data          0x0200e1fc        0x4 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-ctype_.o)
+                0x0200e1fc                __ctype_ptr__
+ .data          0x0200e200        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fflush.o)
+ .data          0x0200e200        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-findfp.o)
+ .data          0x0200e200        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fputwc.o)
+ .data          0x0200e200        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-freer.o)
+ .data          0x0200e200        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fvwrite.o)
+ .data          0x0200e200        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fwalk.o)
+ .data          0x0200e200        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-iswspace.o)
+ .data          0x0200e200     0x34d0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-jp2uc.o)
+ .data          0x020116d0      0x160 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-locale.o)
+                0x020116d0                __mb_cur_max
+                0x020116f0                __default_locale
+ .data          0x02011830        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-makebuf.o)
+ .data          0x02011830        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-malloc.o)
+ .data          0x02011830      0x410 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-mallocr.o)
+                0x02011830                __malloc_av_
+                0x02011c38                __malloc_trim_threshold
+                0x02011c3c                __malloc_sbrk_base
+ .data          0x02011c40        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-mbrtowc.o)
+ .data          0x02011c40       0x94 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-mbtowc_r.o)
+                0x02011c40                __mbtowc
+ .data          0x02011cd4        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-memchr.o)
+ .data          0x02011cd4        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-memmove.o)
+ .data          0x02011cd4        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-mlock.o)
+ .data          0x02011cd4        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-reallocr.o)
+ .data          0x02011cd4        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-sccl.o)
+ .data          0x02011cd4        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strcasecmp.o)
+ .data          0x02011cd4        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strcat.o)
+ .data          0x02011cd4        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strchr.o)
+ .data          0x02011cd4        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strcmp.o)
+ .data          0x02011cd4        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strcpy.o)
+ .data          0x02011cd4        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strlcpy.o)
+ .data          0x02011cd4        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strncasecmp.o)
+ .data          0x02011cd4        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strncmp.o)
+ .data          0x02011cd4        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strncpy.o)
+ .data          0x02011cd4        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strtol.o)
+ .data          0x02011cd4        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strtoul.o)
+ .data          0x02011cd4        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wbuf.o)
+ .data          0x02011cd4        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wcsnrtombs.o)
+ .data          0x02011cd4        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fclose.o)
+ .data          0x02011cd4        0x4 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-getenv_r.o)
+ .data          0x02011cd8        0x4 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-environ.o)
+                0x02011cd8                environ
+ .data          0x02011cdc        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-envlock.o)
+ .data          0x02011cdc       0x44 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(iosupport.o)
+                0x02011ce0                devoptab_list
+ .data          0x02011d20        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(close.o)
+ .data          0x02011d20        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(fstat.o)
+ .data          0x02011d20        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(isatty.o)
+ .data          0x02011d20        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(lseek.o)
+ .data          0x02011d20        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(read.o)
+ .data          0x02011d20        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(sbrk.o)
+ .data          0x02011d20        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(times.o)
+ .data          0x02011d20        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(write.o)
+ .data          0x02011d20        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(malloc_vars.o)
+ .data          0x02011d20        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(build_argv.o)
+ .data          0x02011d20        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(syscall_support.o)
+ .data          0x02011d20        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(handle_manager.o)
+ .data          0x02011d20        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb\libgcc.a(_udivsi3.o)
+ .data          0x02011d20        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb\libgcc.a(_dvmd_tls.o)
+ .data          0x02011d20        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-errno.o)
+ .data          0x02011d20        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crtend.o
+ .data          0x02011d20        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crtn.o
+ *(.data.*)
+ *(.gnu.linkonce.d*)
+                0x02011d20                . = ALIGN (0x4)
+                0x02011d20                __data_end = ABSOLUTE (.)
+                0x02011d20                __dtcm_lma = .
+                0x02011d20                __bss_vma = .
+
+.dtcm           0x0b000000        0x0 load address 0x02011d20
+ *(.dtcm)
+ *(.dtcm.*)
+                0x0b000000                . = ALIGN (0x4)
+                0x0b000000                __dtcm_end = ABSOLUTE (.)
+                0x02011d20                __itcm_lma = (__dtcm_lma + SIZEOF (.dtcm))
+
+.itcm           0x01000100      0x194 load address 0x02011d20
+ *(.itcm)
+ .itcm          0x01000100       0xc8 c:/devkitPro/libnds/lib\libnds9.a(interrupts.o)
+                0x01000100                irqTable
+ .itcm          0x010001c8       0xcc c:/devkitPro/libnds/lib\libnds9.a(interruptDispatcher.o)
+                0x010001c8                IntrMain
+ *itcm.*(.text)
+                0x01000294                . = ALIGN (0x4)
+                0x01000294                __itcm_end = ABSOLUTE (.)
+                0x02011eb4                __vectors_lma = (__itcm_lma + SIZEOF (.itcm))
+
+.vectors        0x01000000        0x0 load address 0x02011eb4
+ *(.vectors)
+ *vectors.*(.text)
+                0x01000000                . = ALIGN (0x4)
+                0x01000000                __vectors_end = ABSOLUTE (.)
+
+.sbss           0x0b000000        0x0
+                0x0b000000                __sbss_start = ABSOLUTE (.)
+                0x0b000000                __sbss_start__ = ABSOLUTE (.)
+ *(.sbss)
+                0x0b000000                . = ALIGN (0x4)
+                0x0b000000                __sbss_end = ABSOLUTE (.)
+
+.bss            0x02011d20     0x1f24
+                0x02011d20                __bss_start = ABSOLUTE (.)
+                0x02011d20                __bss_start__ = ABSOLUTE (.)
+ *(.dynbss)
+ *(.gnu.linkonce.b*)
+ *(.bss*)
+ .bss           0x02011d20        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb/ds_arm9_crt0.o
+ .bss           0x02011d20        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crti.o
+ .bss           0x02011d20       0x1c c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crtbegin.o
+ .bss           0x02011d3c        0x4 main.o
+                0x02011d3c                frame
+ .bss           0x02011d40        0x0 c:/devkitPro/libnds/lib\libnds9.a(console.o)
+ .bss           0x02011d40        0x0 c:/devkitPro/libnds/lib\libnds9.a(touch.o)
+ .bss           0x02011d40        0x0 c:/devkitPro/libnds/lib\libnds9.a(initSystem.o)
+ .bss           0x02011d40        0x8 c:/devkitPro/libnds/lib\libnds9.a(fifosystem.o)
+                0x02011d44                processing
+ .bss           0x02011d48        0x0 c:/devkitPro/libnds/lib\libnds9.a(interrupts.o)
+ .bss           0x02011d48        0x0 c:/devkitPro/libnds/lib\libnds9.a(libnds_exit.o)
+ .bss           0x02011d48        0x0 c:/devkitPro/libnds/lib\libnds9.a(mpu_setup.o)
+ .bss           0x02011d48        0x0 c:/devkitPro/libnds/lib\libnds9.a(biosCalls.o)
+ .bss           0x02011d48        0x0 c:/devkitPro/libnds/lib\libnds9.a(debugprint.o)
+ .bss           0x02011d48        0x0 c:/devkitPro/libnds/lib\libnds9.a(interruptDispatcher.o)
+ .bss           0x02011d48        0x0 c:/devkitPro/libnds/lib\libnds9.a(swiSoftReset.o)
+ .bss           0x02011d48        0x0 c:/devkitPro/libnds/lib\libnds9.a(default_font.bin.o)
+ .bss           0x02011d48        0x0 c:/devkitPro/libnds/lib\libnds9.a(background.o)
+ .bss           0x02011d48        0x0 c:/devkitPro/libnds/lib\libnds9.a(system.o)
+ .bss           0x02011d48        0x0 c:/devkitPro/libnds/lib\libnds9.a(trig.o)
+ .bss           0x02011d48        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-bsearch.o)
+ .bss           0x02011d48        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-impure.o)
+ .bss           0x02011d48        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-init.o)
+ .bss           0x02011d48        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-iprintf.o)
+ .bss           0x02011d48        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-memcpy.o)
+ .bss           0x02011d48        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-memset.o)
+ .bss           0x02011d48        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-setvbuf.o)
+ .bss           0x02011d48        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-siscanf.o)
+ .bss           0x02011d48        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-stdio.o)
+ .bss           0x02011d48        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strlen.o)
+ .bss           0x02011d48        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-svfiscanf.o)
+ .bss           0x02011d48        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-ungetc.o)
+ .bss           0x02011d48        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-vfiprintf.o)
+ .bss           0x02011d48        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wcrtomb.o)
+ .bss           0x02011d48        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wcsrtombs.o)
+ .bss           0x02011d48        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wctomb_r.o)
+ .bss           0x02011d48        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wsetup.o)
+ .bss           0x02011d48        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-ctype_.o)
+ .bss           0x02011d48        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fflush.o)
+ .bss           0x02011d48        0x8 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-findfp.o)
+ .bss           0x02011d50        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fputwc.o)
+ .bss           0x02011d50        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-freer.o)
+ .bss           0x02011d50        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fvwrite.o)
+ .bss           0x02011d50        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fwalk.o)
+ .bss           0x02011d50        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-iswspace.o)
+ .bss           0x02011d50        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-jp2uc.o)
+ .bss           0x02011d50      0x2b8 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-locale.o)
+                0x02011d50                __nlocale_changed
+                0x02011d54                __mlocale_changed
+                0x02011d58                _PathLocale
+ .bss           0x02012008        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-makebuf.o)
+ .bss           0x02012008        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-malloc.o)
+ .bss           0x02012008       0x34 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-mallocr.o)
+                0x02012008                __malloc_top_pad
+                0x0201200c                __malloc_max_sbrked_mem
+                0x02012010                __malloc_max_total_mem
+                0x02012014                __malloc_current_mallinfo
+ .bss           0x0201203c        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-mbrtowc.o)
+ .bss           0x0201203c        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-mbtowc_r.o)
+ .bss           0x0201203c        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-memchr.o)
+ .bss           0x0201203c        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-memmove.o)
+ .bss           0x0201203c        0x4 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-mlock.o)
+ .bss           0x02012040        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-reallocr.o)
+ .bss           0x02012040        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-sccl.o)
+ .bss           0x02012040        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strcasecmp.o)
+ .bss           0x02012040        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strcat.o)
+ .bss           0x02012040        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strchr.o)
+ .bss           0x02012040        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strcmp.o)
+ .bss           0x02012040        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strcpy.o)
+ .bss           0x02012040        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strlcpy.o)
+ .bss           0x02012040        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strncasecmp.o)
+ .bss           0x02012040        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strncmp.o)
+ .bss           0x02012040        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strncpy.o)
+ .bss           0x02012040        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strtol.o)
+ .bss           0x02012040        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strtoul.o)
+ .bss           0x02012040        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wbuf.o)
+ .bss           0x02012040        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wcsnrtombs.o)
+ .bss           0x02012040        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fclose.o)
+ .bss           0x02012040        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-getenv_r.o)
+ .bss           0x02012040        0x4 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-environ.o)
+ .bss           0x02012044        0x4 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-envlock.o)
+ .bss           0x02012048        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(iosupport.o)
+ .bss           0x02012048        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(close.o)
+ .bss           0x02012048        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(fstat.o)
+ .bss           0x02012048        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(isatty.o)
+ .bss           0x02012048        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(lseek.o)
+ .bss           0x02012048        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(read.o)
+ .bss           0x02012048        0x4 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(sbrk.o)
+ .bss           0x0201204c        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(times.o)
+ .bss           0x0201204c        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(write.o)
+ .bss           0x0201204c        0x8 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(malloc_vars.o)
+                0x0201204c                fake_heap_end
+                0x02012050                fake_heap_start
+ .bss           0x02012054        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(build_argv.o)
+ .bss           0x02012054        0x8 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(syscall_support.o)
+                0x02012054                __syscalls
+ .bss           0x0201205c     0x1000 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(handle_manager.o)
+ .bss           0x0201305c        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb\libgcc.a(_udivsi3.o)
+ .bss           0x0201305c        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb\libgcc.a(_dvmd_tls.o)
+ .bss           0x0201305c        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-errno.o)
+ .bss           0x0201305c        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crtend.o
+ .bss           0x0201305c        0x0 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crtn.o
+ *(COMMON)
+ COMMON         0x0201305c       0x5c c:/devkitPro/libnds/lib\libnds9.a(console.o)
+                0x0201305c                currentCopy
+ COMMON         0x020130b8      0xa40 c:/devkitPro/libnds/lib\libnds9.a(fifosystem.o)
+                0x020130b8                fifo_datamsg_data
+                0x020130f8                fifo_buffer
+                0x020138f8                fifo_value32_func
+                0x02013938                fifo_address_func
+                0x02013978                fifo_value32_data
+                0x020139b8                fifo_value32_queue
+                0x020139f8                fifo_data_queue
+                0x02013a38                fifo_address_data
+                0x02013a78                fifo_datamsg_func
+                0x02013ab8                fifo_address_queue
+ COMMON         0x02013af8      0x148 c:/devkitPro/libnds/lib\libnds9.a(background.o)
+                0x02013af8                bgState
+                0x02013c38                bgIsTextLut
+ COMMON         0x02013c40        0x4 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(times.o)
+                0x02013c40                punixTime
+                0x02013c44                . = ALIGN (0x4)
+                0x02013c44                __bss_end = ABSOLUTE (.)
+                0x02013c44                __bss_end__ = __bss_end
+                0x02013c44                _end = __bss_end__
+                0x02013c44                __end__ = __bss_end__
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.ARM.attributes
+                0x00000000       0x2d load address 0x02011d20
+ .ARM.attributes
+                0x00000000       0x21 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb/ds_arm9_crt0.o
+ .ARM.attributes
+                0x00000021       0x20 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crti.o
+ .ARM.attributes
+                0x00000041       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crtbegin.o
+ .ARM.attributes
+                0x00000071       0x27 main.o
+ .ARM.attributes
+                0x00000098       0x27 c:/devkitPro/libnds/lib\libnds9.a(console.o)
+ .ARM.attributes
+                0x000000bf       0x27 c:/devkitPro/libnds/lib\libnds9.a(touch.o)
+ .ARM.attributes
+                0x000000e6       0x27 c:/devkitPro/libnds/lib\libnds9.a(initSystem.o)
+ .ARM.attributes
+                0x0000010d       0x27 c:/devkitPro/libnds/lib\libnds9.a(fifosystem.o)
+ .ARM.attributes
+                0x00000134       0x27 c:/devkitPro/libnds/lib\libnds9.a(interrupts.o)
+ .ARM.attributes
+                0x0000015b       0x27 c:/devkitPro/libnds/lib\libnds9.a(libnds_exit.o)
+ .ARM.attributes
+                0x00000182       0x21 c:/devkitPro/libnds/lib\libnds9.a(mpu_setup.o)
+ .ARM.attributes
+                0x000001a3       0x1b c:/devkitPro/libnds/lib\libnds9.a(biosCalls.o)
+ .ARM.attributes
+                0x000001be       0x1b c:/devkitPro/libnds/lib\libnds9.a(debugprint.o)
+ .ARM.attributes
+                0x000001d9       0x1b c:/devkitPro/libnds/lib\libnds9.a(interruptDispatcher.o)
+ .ARM.attributes
+                0x000001f4       0x21 c:/devkitPro/libnds/lib\libnds9.a(swiSoftReset.o)
+ .ARM.attributes
+                0x00000215       0x14 c:/devkitPro/libnds/lib\libnds9.a(default_font.bin.o)
+ .ARM.attributes
+                0x00000229       0x27 c:/devkitPro/libnds/lib\libnds9.a(background.o)
+ .ARM.attributes
+                0x00000250       0x27 c:/devkitPro/libnds/lib\libnds9.a(system.o)
+ .ARM.attributes
+                0x00000277       0x27 c:/devkitPro/libnds/lib\libnds9.a(trig.o)
+ .ARM.attributes
+                0x0000029e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-bsearch.o)
+ .ARM.attributes
+                0x000002ce       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-impure.o)
+ .ARM.attributes
+                0x000002fe       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-init.o)
+ .ARM.attributes
+                0x0000032e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-iprintf.o)
+ .ARM.attributes
+                0x0000035e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-memcpy.o)
+ .ARM.attributes
+                0x0000038e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-memset.o)
+ .ARM.attributes
+                0x000003be       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-setvbuf.o)
+ .ARM.attributes
+                0x000003ee       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-siscanf.o)
+ .ARM.attributes
+                0x0000041e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-stdio.o)
+ .ARM.attributes
+                0x0000044e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strlen.o)
+ .ARM.attributes
+                0x0000047e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-svfiscanf.o)
+ .ARM.attributes
+                0x000004ae       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-ungetc.o)
+ .ARM.attributes
+                0x000004de       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-vfiprintf.o)
+ .ARM.attributes
+                0x0000050e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wcrtomb.o)
+ .ARM.attributes
+                0x0000053e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wcsrtombs.o)
+ .ARM.attributes
+                0x0000056e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wctomb_r.o)
+ .ARM.attributes
+                0x0000059e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wsetup.o)
+ .ARM.attributes
+                0x000005ce       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-ctype_.o)
+ .ARM.attributes
+                0x000005fe       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fflush.o)
+ .ARM.attributes
+                0x0000062e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-findfp.o)
+ .ARM.attributes
+                0x0000065e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fputwc.o)
+ .ARM.attributes
+                0x0000068e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-freer.o)
+ .ARM.attributes
+                0x000006be       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fvwrite.o)
+ .ARM.attributes
+                0x000006ee       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fwalk.o)
+ .ARM.attributes
+                0x0000071e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-iswspace.o)
+ .ARM.attributes
+                0x0000074e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-jp2uc.o)
+ .ARM.attributes
+                0x0000077e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-locale.o)
+ .ARM.attributes
+                0x000007ae       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-makebuf.o)
+ .ARM.attributes
+                0x000007de       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-malloc.o)
+ .ARM.attributes
+                0x0000080e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-mallocr.o)
+ .ARM.attributes
+                0x0000083e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-mbrtowc.o)
+ .ARM.attributes
+                0x0000086e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-mbtowc_r.o)
+ .ARM.attributes
+                0x0000089e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-memchr.o)
+ .ARM.attributes
+                0x000008ce       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-memmove.o)
+ .ARM.attributes
+                0x000008fe       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-mlock.o)
+ .ARM.attributes
+                0x0000092e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-reallocr.o)
+ .ARM.attributes
+                0x0000095e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-sccl.o)
+ .ARM.attributes
+                0x0000098e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strcasecmp.o)
+ .ARM.attributes
+                0x000009be       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strcat.o)
+ .ARM.attributes
+                0x000009ee       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strchr.o)
+ .ARM.attributes
+                0x00000a1e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strcmp.o)
+ .ARM.attributes
+                0x00000a4e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strcpy.o)
+ .ARM.attributes
+                0x00000a7e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strlcpy.o)
+ .ARM.attributes
+                0x00000aae       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strncasecmp.o)
+ .ARM.attributes
+                0x00000ade       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strncmp.o)
+ .ARM.attributes
+                0x00000b0e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strncpy.o)
+ .ARM.attributes
+                0x00000b3e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strtol.o)
+ .ARM.attributes
+                0x00000b6e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strtoul.o)
+ .ARM.attributes
+                0x00000b9e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wbuf.o)
+ .ARM.attributes
+                0x00000bce       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wcsnrtombs.o)
+ .ARM.attributes
+                0x00000bfe       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fclose.o)
+ .ARM.attributes
+                0x00000c2e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-getenv_r.o)
+ .ARM.attributes
+                0x00000c5e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-environ.o)
+ .ARM.attributes
+                0x00000c8e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-envlock.o)
+ .ARM.attributes
+                0x00000cbe       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(iosupport.o)
+ .ARM.attributes
+                0x00000cee       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(close.o)
+ .ARM.attributes
+                0x00000d1e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(fstat.o)
+ .ARM.attributes
+                0x00000d4e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(isatty.o)
+ .ARM.attributes
+                0x00000d7e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(lseek.o)
+ .ARM.attributes
+                0x00000dae       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(read.o)
+ .ARM.attributes
+                0x00000dde       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(sbrk.o)
+ .ARM.attributes
+                0x00000e0e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(times.o)
+ .ARM.attributes
+                0x00000e3e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(write.o)
+ .ARM.attributes
+                0x00000e6e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(malloc_vars.o)
+ .ARM.attributes
+                0x00000e9e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(build_argv.o)
+ .ARM.attributes
+                0x00000ece       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(syscall_support.o)
+ .ARM.attributes
+                0x00000efe       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(handle_manager.o)
+ .ARM.attributes
+                0x00000f2e       0x20 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb\libgcc.a(_udivsi3.o)
+ .ARM.attributes
+                0x00000f4e       0x20 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb\libgcc.a(_dvmd_tls.o)
+ .ARM.attributes
+                0x00000f6e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-errno.o)
+ .ARM.attributes
+                0x00000f9e       0x30 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crtend.o
+ .ARM.attributes
+                0x00000fce       0x20 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crtn.o
+
+.comment        0x00000000       0x22 load address 0x02011d20
+ *(.comment)
+ .comment       0x00000000       0x22 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crtbegin.o
+                                 0x23 (size before relaxing)
+ .comment       0x00000000       0x23 main.o
+ .comment       0x00000000       0x23 c:/devkitPro/libnds/lib\libnds9.a(console.o)
+ .comment       0x00000000       0x23 c:/devkitPro/libnds/lib\libnds9.a(touch.o)
+ .comment       0x00000000       0x23 c:/devkitPro/libnds/lib\libnds9.a(initSystem.o)
+ .comment       0x00000000       0x23 c:/devkitPro/libnds/lib\libnds9.a(fifosystem.o)
+ .comment       0x00000000       0x23 c:/devkitPro/libnds/lib\libnds9.a(interrupts.o)
+ .comment       0x00000000       0x23 c:/devkitPro/libnds/lib\libnds9.a(libnds_exit.o)
+ .comment       0x00000000       0x23 c:/devkitPro/libnds/lib\libnds9.a(background.o)
+ .comment       0x00000000       0x23 c:/devkitPro/libnds/lib\libnds9.a(system.o)
+ .comment       0x00000000       0x23 c:/devkitPro/libnds/lib\libnds9.a(trig.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-bsearch.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-impure.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-init.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-iprintf.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-memcpy.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-memset.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-setvbuf.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-siscanf.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-stdio.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strlen.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-svfiscanf.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-ungetc.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-vfiprintf.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wcrtomb.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wcsrtombs.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wctomb_r.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wsetup.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-ctype_.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fflush.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-findfp.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fputwc.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-freer.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fvwrite.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fwalk.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-iswspace.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-jp2uc.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-locale.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-makebuf.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-malloc.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-mallocr.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-mbrtowc.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-mbtowc_r.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-memchr.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-memmove.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-mlock.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-reallocr.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-sccl.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strcasecmp.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strcat.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strchr.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strcmp.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strcpy.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strlcpy.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strncasecmp.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strncmp.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strncpy.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strtol.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-strtoul.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wbuf.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-wcsnrtombs.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-fclose.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-getenv_r.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-environ.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-envlock.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(iosupport.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(close.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(fstat.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(isatty.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(lseek.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(read.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(sbrk.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(times.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(write.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(malloc_vars.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(build_argv.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(syscall_support.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a(handle_manager.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a(lib_a-errno.o)
+ .comment       0x00000000       0x23 c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crtend.o
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x00000000      0x1e0 load address 0x02011d20
+ *(.debug_aranges)
+ .debug_aranges
+                0x00000000       0x20 main.o
+ .debug_aranges
+                0x00000020       0x20 c:/devkitPro/libnds/lib\libnds9.a(console.o)
+ .debug_aranges
+                0x00000040       0x20 c:/devkitPro/libnds/lib\libnds9.a(touch.o)
+ .debug_aranges
+                0x00000060       0x20 c:/devkitPro/libnds/lib\libnds9.a(initSystem.o)
+ .debug_aranges
+                0x00000080       0x20 c:/devkitPro/libnds/lib\libnds9.a(fifosystem.o)
+ .debug_aranges
+                0x000000a0       0x20 c:/devkitPro/libnds/lib\libnds9.a(interrupts.o)
+ .debug_aranges
+                0x000000c0       0x20 c:/devkitPro/libnds/lib\libnds9.a(libnds_exit.o)
+ .debug_aranges
+                0x000000e0       0x20 c:/devkitPro/libnds/lib\libnds9.a(mpu_setup.o)
+ .debug_aranges
+                0x00000100       0x20 c:/devkitPro/libnds/lib\libnds9.a(biosCalls.o)
+ .debug_aranges
+                0x00000120       0x20 c:/devkitPro/libnds/lib\libnds9.a(debugprint.o)
+ .debug_aranges
+                0x00000140       0x20 c:/devkitPro/libnds/lib\libnds9.a(interruptDispatcher.o)
+ .debug_aranges
+                0x00000160       0x20 c:/devkitPro/libnds/lib\libnds9.a(swiSoftReset.o)
+ .debug_aranges
+                0x00000180       0x20 c:/devkitPro/libnds/lib\libnds9.a(background.o)
+ .debug_aranges
+                0x000001a0       0x20 c:/devkitPro/libnds/lib\libnds9.a(system.o)
+ .debug_aranges
+                0x000001c0       0x20 c:/devkitPro/libnds/lib\libnds9.a(trig.o)
+
+.debug_pubnames
+                0x00000000      0x673 load address 0x02011d20
+ *(.debug_pubnames)
+ .debug_pubnames
+                0x00000000       0x30 main.o
+ .debug_pubnames
+                0x00000030      0x12a c:/devkitPro/libnds/lib\libnds9.a(console.o)
+ .debug_pubnames
+                0x0000015a       0x30 c:/devkitPro/libnds/lib\libnds9.a(touch.o)
+ .debug_pubnames
+                0x0000018a       0x21 c:/devkitPro/libnds/lib\libnds9.a(initSystem.o)
+ .debug_pubnames
+                0x000001ab      0x259 c:/devkitPro/libnds/lib\libnds9.a(fifosystem.o)
+ .debug_pubnames
+                0x00000404       0x80 c:/devkitPro/libnds/lib\libnds9.a(interrupts.o)
+ .debug_pubnames
+                0x00000484       0x38 c:/devkitPro/libnds/lib\libnds9.a(libnds_exit.o)
+ .debug_pubnames
+                0x000004bc       0xab c:/devkitPro/libnds/lib\libnds9.a(background.o)
+ .debug_pubnames
+                0x00000567       0x73 c:/devkitPro/libnds/lib\libnds9.a(system.o)
+ .debug_pubnames
+                0x000005da       0x99 c:/devkitPro/libnds/lib\libnds9.a(trig.o)
+
+.debug_info     0x00000000     0x6022 load address 0x02011d20
+ *(.debug_info)
+ .debug_info    0x00000000      0x524 main.o
+ .debug_info    0x00000524     0x1e29 c:/devkitPro/libnds/lib\libnds9.a(console.o)
+ .debug_info    0x0000234d      0x2c5 c:/devkitPro/libnds/lib\libnds9.a(touch.o)
+ .debug_info    0x00002612      0xd2f c:/devkitPro/libnds/lib\libnds9.a(initSystem.o)
+ .debug_info    0x00003341      0xf8d c:/devkitPro/libnds/lib\libnds9.a(fifosystem.o)
+ .debug_info    0x000042ce      0x3ec c:/devkitPro/libnds/lib\libnds9.a(interrupts.o)
+ .debug_info    0x000046ba      0x2a7 c:/devkitPro/libnds/lib\libnds9.a(libnds_exit.o)
+ .debug_info    0x00004961       0xc4 c:/devkitPro/libnds/lib\libnds9.a(mpu_setup.o)
+ .debug_info    0x00004a25       0xbf c:/devkitPro/libnds/lib\libnds9.a(biosCalls.o)
+ .debug_info    0x00004ae4       0xc0 c:/devkitPro/libnds/lib\libnds9.a(debugprint.o)
+ .debug_info    0x00004ba4       0xc9 c:/devkitPro/libnds/lib\libnds9.a(interruptDispatcher.o)
+ .debug_info    0x00004c6d       0xc2 c:/devkitPro/libnds/lib\libnds9.a(swiSoftReset.o)
+ .debug_info    0x00004d2f      0x883 c:/devkitPro/libnds/lib\libnds9.a(background.o)
+ .debug_info    0x000055b2      0x64e c:/devkitPro/libnds/lib\libnds9.a(system.o)
+ .debug_info    0x00005c00      0x422 c:/devkitPro/libnds/lib\libnds9.a(trig.o)
+
+.debug_abbrev   0x00000000     0x14b6 load address 0x02011d20
+ *(.debug_abbrev)
+ .debug_abbrev  0x00000000      0x181 main.o
+ .debug_abbrev  0x00000181      0x3fe c:/devkitPro/libnds/lib\libnds9.a(console.o)
+ .debug_abbrev  0x0000057f      0x12c c:/devkitPro/libnds/lib\libnds9.a(touch.o)
+ .debug_abbrev  0x000006ab      0x220 c:/devkitPro/libnds/lib\libnds9.a(initSystem.o)
+ .debug_abbrev  0x000008cb      0x317 c:/devkitPro/libnds/lib\libnds9.a(fifosystem.o)
+ .debug_abbrev  0x00000be2      0x1bd c:/devkitPro/libnds/lib\libnds9.a(interrupts.o)
+ .debug_abbrev  0x00000d9f      0x138 c:/devkitPro/libnds/lib\libnds9.a(libnds_exit.o)
+ .debug_abbrev  0x00000ed7       0x14 c:/devkitPro/libnds/lib\libnds9.a(mpu_setup.o)
+ .debug_abbrev  0x00000eeb       0x14 c:/devkitPro/libnds/lib\libnds9.a(biosCalls.o)
+ .debug_abbrev  0x00000eff       0x14 c:/devkitPro/libnds/lib\libnds9.a(debugprint.o)
+ .debug_abbrev  0x00000f13       0x14 c:/devkitPro/libnds/lib\libnds9.a(interruptDispatcher.o)
+ .debug_abbrev  0x00000f27       0x14 c:/devkitPro/libnds/lib\libnds9.a(swiSoftReset.o)
+ .debug_abbrev  0x00000f3b      0x25e c:/devkitPro/libnds/lib\libnds9.a(background.o)
+ .debug_abbrev  0x00001199      0x1a1 c:/devkitPro/libnds/lib\libnds9.a(system.o)
+ .debug_abbrev  0x0000133a      0x17c c:/devkitPro/libnds/lib\libnds9.a(trig.o)
+
+.debug_line     0x00000000     0x20ea load address 0x02011d20
+ *(.debug_line)
+ .debug_line    0x00000000      0x186 main.o
+ .debug_line    0x00000186      0x6ad c:/devkitPro/libnds/lib\libnds9.a(console.o)
+ .debug_line    0x00000833      0x21e c:/devkitPro/libnds/lib\libnds9.a(touch.o)
+ .debug_line    0x00000a51      0x342 c:/devkitPro/libnds/lib\libnds9.a(initSystem.o)
+ .debug_line    0x00000d93      0x5d4 c:/devkitPro/libnds/lib\libnds9.a(fifosystem.o)
+ .debug_line    0x00001367      0x1b8 c:/devkitPro/libnds/lib\libnds9.a(interrupts.o)
+ .debug_line    0x0000151f      0x1ca c:/devkitPro/libnds/lib\libnds9.a(libnds_exit.o)
+ .debug_line    0x000016e9       0xe1 c:/devkitPro/libnds/lib\libnds9.a(mpu_setup.o)
+ .debug_line    0x000017ca       0xbf c:/devkitPro/libnds/lib\libnds9.a(biosCalls.o)
+ .debug_line    0x00001889       0x94 c:/devkitPro/libnds/lib\libnds9.a(debugprint.o)
+ .debug_line    0x0000191d       0xc2 c:/devkitPro/libnds/lib\libnds9.a(interruptDispatcher.o)
+ .debug_line    0x000019df       0x91 c:/devkitPro/libnds/lib\libnds9.a(swiSoftReset.o)
+ .debug_line    0x00001a70      0x27f c:/devkitPro/libnds/lib\libnds9.a(background.o)
+ .debug_line    0x00001cef      0x258 c:/devkitPro/libnds/lib\libnds9.a(system.o)
+ .debug_line    0x00001f47      0x1a3 c:/devkitPro/libnds/lib\libnds9.a(trig.o)
+
+.debug_frame    0x00000000      0x8d0 load address 0x02011d20
+ *(.debug_frame)
+ .debug_frame   0x00000000       0x4c main.o
+ .debug_frame   0x0000004c      0x1ec c:/devkitPro/libnds/lib\libnds9.a(console.o)
+ .debug_frame   0x00000238       0x48 c:/devkitPro/libnds/lib\libnds9.a(touch.o)
+ .debug_frame   0x00000280       0x30 c:/devkitPro/libnds/lib\libnds9.a(initSystem.o)
+ .debug_frame   0x000002b0      0x2bc c:/devkitPro/libnds/lib\libnds9.a(fifosystem.o)
+ .debug_frame   0x0000056c       0xbc c:/devkitPro/libnds/lib\libnds9.a(interrupts.o)
+ .debug_frame   0x00000628       0x3c c:/devkitPro/libnds/lib\libnds9.a(libnds_exit.o)
+ .debug_frame   0x00000664       0xcc c:/devkitPro/libnds/lib\libnds9.a(background.o)
+ .debug_frame   0x00000730       0xb8 c:/devkitPro/libnds/lib\libnds9.a(system.o)
+ .debug_frame   0x000007e8       0xe8 c:/devkitPro/libnds/lib\libnds9.a(trig.o)
+
+.debug_str      0x00000000     0x225d load address 0x02011d20
+ *(.debug_str)
+ .debug_str     0x00000000      0x41c main.o
+                                0x470 (size before relaxing)
+ .debug_str     0x0000041c      0xe2f c:/devkitPro/libnds/lib\libnds9.a(console.o)
+                                0xff0 (size before relaxing)
+ .debug_str     0x0000124b      0x115 c:/devkitPro/libnds/lib\libnds9.a(touch.o)
+                                0x1f6 (size before relaxing)
+ .debug_str     0x00001360      0x17c c:/devkitPro/libnds/lib\libnds9.a(initSystem.o)
+                                0x7f4 (size before relaxing)
+ .debug_str     0x000014dc      0x53b c:/devkitPro/libnds/lib\libnds9.a(fifosystem.o)
+                                0x726 (size before relaxing)
+ .debug_str     0x00001a17      0x12b c:/devkitPro/libnds/lib\libnds9.a(interrupts.o)
+                                0x32a (size before relaxing)
+ .debug_str     0x00001b42      0x136 c:/devkitPro/libnds/lib\libnds9.a(libnds_exit.o)
+                                0x296 (size before relaxing)
+ .debug_str     0x00001c78      0x304 c:/devkitPro/libnds/lib\libnds9.a(background.o)
+                                0x665 (size before relaxing)
+ .debug_str     0x00001f7c      0x222 c:/devkitPro/libnds/lib\libnds9.a(system.o)
+                                0x48d (size before relaxing)
+ .debug_str     0x0000219e       0xbf c:/devkitPro/libnds/lib\libnds9.a(trig.o)
+                                0x195 (size before relaxing)
+
+.debug_loc      0x00000000     0x254d load address 0x02011d20
+ *(.debug_loc)
+ .debug_loc     0x00000000       0x37 main.o
+ .debug_loc     0x00000037      0xd62 c:/devkitPro/libnds/lib\libnds9.a(console.o)
+ .debug_loc     0x00000d99       0x3e c:/devkitPro/libnds/lib\libnds9.a(touch.o)
+ .debug_loc     0x00000dd7       0x32 c:/devkitPro/libnds/lib\libnds9.a(initSystem.o)
+ .debug_loc     0x00000e09      0xc6e c:/devkitPro/libnds/lib\libnds9.a(fifosystem.o)
+ .debug_loc     0x00001a77      0x150 c:/devkitPro/libnds/lib\libnds9.a(interrupts.o)
+ .debug_loc     0x00001bc7       0x66 c:/devkitPro/libnds/lib\libnds9.a(libnds_exit.o)
+ .debug_loc     0x00001c2d      0x29b c:/devkitPro/libnds/lib\libnds9.a(background.o)
+ .debug_loc     0x00001ec8      0x177 c:/devkitPro/libnds/lib\libnds9.a(system.o)
+ .debug_loc     0x0000203f      0x50e c:/devkitPro/libnds/lib\libnds9.a(trig.o)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.stack          0x00080000        0x0 load address 0x02011d20
+                0x00080000                _stack = .
+ *(.stack)
+LOAD c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb/ds_arm9_crt0.o
+LOAD c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crti.o
+LOAD c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crtbegin.o
+LOAD main.o
+LOAD c:/devkitPro/libnds/lib\libnds9.a
+LOAD c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libstdc++.a
+LOAD c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libm.a
+START GROUP
+LOAD c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb\libgcc.a
+LOAD c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libg.a
+LOAD c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libc.a
+LOAD c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/../../../../arm-eabi/lib/thumb\libsysbase.a
+END GROUP
+LOAD c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crtend.o
+LOAD c:/devkitpro/devkitarm/bin/../lib/gcc/arm-eabi/4.4.3/thumb/crtn.o
+OUTPUT(c:/devkitPro/examples/nds/hello_world/hello_world.elf elf32-littlearm)
+
+.debug_ranges   0x00000000      0x790 load address 0x02011d20
+ .debug_ranges  0x00000000      0x220 c:/devkitPro/libnds/lib\libnds9.a(console.o)
+ .debug_ranges  0x00000220       0x18 c:/devkitPro/libnds/lib\libnds9.a(touch.o)
+ .debug_ranges  0x00000238      0x410 c:/devkitPro/libnds/lib\libnds9.a(fifosystem.o)
+ .debug_ranges  0x00000648       0x30 c:/devkitPro/libnds/lib\libnds9.a(interrupts.o)
+ .debug_ranges  0x00000678       0x78 c:/devkitPro/libnds/lib\libnds9.a(background.o)
+ .debug_ranges  0x000006f0       0xa0 c:/devkitPro/libnds/lib\libnds9.a(trig.o)

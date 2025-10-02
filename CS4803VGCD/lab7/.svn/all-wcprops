@@ -1,0 +1,35 @@
+K 25
+svn:wc:ra_dav:version-url
+V 39
+/svn/!svn/ver/106/trunk/CS4803VGCD/lab7
+END
+build_asm.bat
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/106/trunk/CS4803VGCD/lab7/build_asm.bat
+END
+build_c.bat
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/106/trunk/CS4803VGCD/lab7/build_c.bat
+END
+arm7.c
+K 25
+svn:wc:ra_dav:version-url
+V 46
+/svn/!svn/ver/106/trunk/CS4803VGCD/lab7/arm7.c
+END
+report.txt
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/106/trunk/CS4803VGCD/lab7/report.txt
+END
+arm9.c
+K 25
+svn:wc:ra_dav:version-url
+V 46
+/svn/!svn/ver/106/trunk/CS4803VGCD/lab7/arm9.c
+END

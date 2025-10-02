@@ -1,0 +1,210 @@
+
+
+encode:
+
+Total Static Call Graph Edge Count:      41
+
+Total Loop Count:                        17
+
+Max Loops in a Function:                 17
+Min Loops in a Function:                 1
+Average Loops in a Function:             1.416667e+00
+
+Max Loop BBs in a Function:              8
+Min Loop BBs in a Function:              1
+Average Loops BBs in a Function:         4.500000e+00
+
+Total Function Count:                    7
+Total Branch Edge Count:                 273
+
+Max BBs in a Function:                   71
+Min BBs in a Function:                   1
+Average BBs in a Function:               2.985714e+01
+
+Max edges in a Function CFG:             102
+Min edges in a Function CFG:             40
+Average edges in a Function:             3.900000e+01
+
+Max Dominators Per BasicBlock:           11
+Min Dominators Per BasicBlock:           1
+Average Dominators Per BasicBlock:       5.818182e+00
+
+Max Dominated Per BasicBlock:            11
+Min Dominated Per BasicBlock:            1
+Average Dominated Per BasicBlock:        5.818182e+00
+Unreachable Blocks:                      0
+
+
+cjpeg:
+
+Total Static Call Graph Edge Count:      819
+
+Total Loop Count:                        291
+
+Max Loops in a Function:                 291
+Min Loops in a Function:                 1
+Average Loops in a Function:             2.020833e+00
+
+Max Loop BBs in a Function:              210
+Min Loop BBs in a Function:              1
+Average Loops BBs in a Function:         1.018750e+01
+
+Total Function Count:                    127
+Total Branch Edge Count:                 3307
+
+Max BBs in a Function:                   374
+Min BBs in a Function:                   1
+Average BBs in a Function:               1.822047e+01
+
+Max edges in a Function CFG:             576
+Min edges in a Function CFG:             4
+Average edges in a Function:             2.603937e+01
+
+Max Dominators Per BasicBlock:           52
+Min Dominators Per BasicBlock:           1
+Average Dominators Per BasicBlock:       1.072602e+01
+
+Max Dominated Per BasicBlock:            52
+Min Dominated Per BasicBlock:            1
+Average Dominated Per BasicBlock:        1.072602e+01
+Unreachable Blocks:                      0
+
+
+mpeg2decode:
+
+Total Static Call Graph Edge Count:      589
+
+Total Loop Count:                        144
+
+Max Loops in a Function:                 144
+Min Loops in a Function:                 1
+Average Loops in a Function:             2.571429e+00
+
+Max Loop BBs in a Function:              535
+Min Loop BBs in a Function:              1
+Average Loops BBs in a Function:         3.307143e+01
+
+Total Function Count:                    32
+Total Branch Edge Count:                 2087
+
+Max BBs in a Function:                   591
+Min BBs in a Function:                   1
+Average BBs in a Function:               4.531250e+01
+
+Max edges in a Function CFG:             883
+Min edges in a Function CFG:             6
+Average edges in a Function:             6.521875e+01
+
+Max Dominators Per BasicBlock:           46
+Min Dominators Per BasicBlock:           1
+Average Dominators Per BasicBlock:       1.403379e+01
+
+Max Dominated Per BasicBlock:            46
+Min Dominated Per BasicBlock:            1
+Average Dominated Per BasicBlock:        1.403379e+01
+Unreachable Blocks:                      0
+
+
+toast:
+
+Total Static Call Graph Edge Count:      241
+
+Total Loop Count:                        72
+
+Max Loops in a Function:                 72
+Min Loops in a Function:                 1
+Average Loops in a Function:             1.220339e+00
+
+Max Loop BBs in a Function:              293
+Min Loop BBs in a Function:              1
+Average Loops BBs in a Function:         1.477966e+01
+
+Total Function Count:                    20
+Total Branch Edge Count:                 1068
+
+Max BBs in a Function:                   300
+Min BBs in a Function:                   1
+Average BBs in a Function:               3.750000e+01
+
+Max edges in a Function CFG:             439
+Min edges in a Function CFG:             6
+Average edges in a Function:             5.340000e+01
+
+Max Dominators Per BasicBlock:           107
+Min Dominators Per BasicBlock:           1
+Average Dominators Per BasicBlock:       2.902933e+01
+
+Max Dominated Per BasicBlock:            107
+Min Dominated Per BasicBlock:            1
+Average Dominated Per BasicBlock:        2.902933e+01
+Unreachable Blocks:                      0
+
+
+rawdaudio:
+
+Total Static Call Graph Edge Count:      8
+
+Total Loop Count:                        2
+
+Max Loops in a Function:                 2
+Min Loops in a Function:                 2
+Average Loops in a Function:             4.000000e-01
+
+Max Loop BBs in a Function:              15
+Min Loop BBs in a Function:              10
+Average Loops BBs in a Function:         5.000000e+00
+
+Total Function Count:                    1
+Total Branch Edge Count:                 25
+
+Max BBs in a Function:                   18
+Min BBs in a Function:                   18
+Average BBs in a Function:               1.800000e+01
+
+Max edges in a Function CFG:             25
+Min edges in a Function CFG:             25
+Average edges in a Function:             2.500000e+01
+
+Max Dominators Per BasicBlock:           11
+Min Dominators Per BasicBlock:           1
+Average Dominators Per BasicBlock:       6.222222e+00
+
+Max Dominated Per BasicBlock:            11
+Min Dominated Per BasicBlock:            1
+Average Dominated Per BasicBlock:        6.222222e+00
+Unreachable Blocks:                      0
+
+
+rawcaudio:
+
+Total Static Call Graph Edge Count:      8
+
+Total Loop Count:                        2
+
+Max Loops in a Function:                 2
+Min Loops in a Function:                 2
+Average Loops in a Function:             4.000000e-01
+
+Max Loop BBs in a Function:              14
+Min Loop BBs in a Function:              7
+Average Loops BBs in a Function:         4.200000e+00
+
+Total Function Count:                    1
+Total Branch Edge Count:                 23
+
+Max BBs in a Function:                   17
+Min BBs in a Function:                   17
+Average BBs in a Function:               1.700000e+01
+
+Max edges in a Function CFG:             23
+Min edges in a Function CFG:             23
+Average edges in a Function:             2.300000e+01
+
+Max Dominators Per BasicBlock:           10
+Min Dominators Per BasicBlock:           1
+Average Dominators Per BasicBlock:       5.764706e+00
+
+Max Dominated Per BasicBlock:            10
+Min Dominated Per BasicBlock:            1
+Average Dominated Per BasicBlock:        5.764706e+00
+Unreachable Blocks:                      0

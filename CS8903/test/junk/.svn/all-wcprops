@@ -1,0 +1,119 @@
+K 25
+svn:wc:ra_dav:version-url
+V 40
+/svn/!svn/ver/123/trunk/CS8903/test/junk
+END
+continue.c
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/123/trunk/CS8903/test/junk/continue.c
+END
+foo.bc
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/123/trunk/CS8903/test/junk/foo.bc
+END
+indirect.ll
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/123/trunk/CS8903/test/junk/indirect.ll
+END
+bar.ll
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/123/trunk/CS8903/test/junk/bar.ll
+END
+foo2.ll
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/!svn/ver/123/trunk/CS8903/test/junk/foo2.ll
+END
+foo_inter2.ll
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/123/trunk/CS8903/test/junk/foo_inter2.ll
+END
+nopreheader.c
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/123/trunk/CS8903/test/junk/nopreheader.c
+END
+switchstat.c
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/123/trunk/CS8903/test/junk/switchstat.c
+END
+indirect.c
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/123/trunk/CS8903/test/junk/indirect.c
+END
+baz.ll
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/123/trunk/CS8903/test/junk/baz.ll
+END
+indirect.bc
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/123/trunk/CS8903/test/junk/indirect.bc
+END
+bar.c
+K 25
+svn:wc:ra_dav:version-url
+V 46
+/svn/!svn/ver/123/trunk/CS8903/test/junk/bar.c
+END
+foo2.bc
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/!svn/ver/123/trunk/CS8903/test/junk/foo2.bc
+END
+foo.ll
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/123/trunk/CS8903/test/junk/foo.ll
+END
+foo_inter.ll
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/123/trunk/CS8903/test/junk/foo_inter.ll
+END
+bar2.ll
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/!svn/ver/123/trunk/CS8903/test/junk/bar2.ll
+END
+nopreheader.ll
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/123/trunk/CS8903/test/junk/nopreheader.ll
+END
+switchstat.ll
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/123/trunk/CS8903/test/junk/switchstat.ll
+END
+foo.c
+K 25
+svn:wc:ra_dav:version-url
+V 46
+/svn/!svn/ver/123/trunk/CS8903/test/junk/foo.c
+END

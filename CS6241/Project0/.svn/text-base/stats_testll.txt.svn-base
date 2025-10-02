@@ -1,0 +1,32 @@
+Total Function Count:                    3
+Total Edge Count:                        17
+
+Max BBs in a Function:                   8
+Min BBs in a Function:                   4
+Average BBs in a Function:               5.666667e+00
+
+Max edges in a Function:                 9
+Min edges in a Function:                 3
+Average edgess in a Function:            5.666667e+00
+
+Max Dominators Per BasicBlock:           8
+Min Dominators Per BasicBlock:           1
+Average Dominators Per BasicBlock:       5.176471e+00
+
+Max Dominated Per BasicBlock:            0
+Min Dominated Per BasicBlock:            0
+Average Dominated Per BasicBlock:        1.123422e-317
+Unreachable Blocks:                      1
+
+Total Loop Count:                        2
+
+Max Loops in a Function:                 2
+Min Loops in a Function:                 2
+Average Loops in a Function:             5.000000e-01
+
+Max Loop BBs in a Function:              5
+Min Loop BBs in a Function:              2
+Average Loops BBs in a Function:         1.750000e+00
+
+
+

@@ -1,0 +1,78 @@
+CS4803DGC
+Puyan Lotfi
+Prof Hyesoon Kim
+
+Description:
+
+I started with the code provided by the slide.
+The code is an exact copy of code that exists in the devkit library, so I used the devkit code because there were somethings that were not right.
+
+In the arm7 code I fetched the coordinates for TSC_MEASURE_X and TSC_MEASURE_Y and wrote them to memory locations  0x02400001 and 0x02400009.
+
+In the arm9 code I had to read from memory locations 0x02400010 and 0x02400004.
+I noticed that the most significant words changed quickly and that the least significant changed slowly.
+So I shifted the most significant right 4 bits.
+I then added the two values together.
+This is how I print the exact pixel coordinate touched on the touchscreen to the upper display:
+
+    while(1)
+    {
+        int xtmp = *Xreg;
+        int ytmp = *Yreg;
+        xtmp = ((xtmp & 0xF00) >> 4) + ((0x00F & xtmp));
+        ytmp = ((ytmp & 0xF00) >> 4) + ((0x00F & ytmp));
+        
+        iprintf ("\x1b[5;0H X:  %d  ", xtmp);
+        iprintf ("\x1b[6;0H Y:  %d  ", ytmp);
+        *Xreg = 0;
+        *Yreg = 0;
+        swiWaitForVBlank();
+    }
+
+In the arm9 code I also had to changed the display screen to the upper display:
+
+    consoleSelect(&topScreen);
+
+Problems encountered and solutions:
+
+Writing the assembly code was pretty easy except for the code that retrives the touch screen coordinates.
+When writing the assembly from scratch I normally try to use the general purpose registers r4-r8.
+I also try to do as few loads and stores as possible.
+The code I wrote didn't work at all and I spend a lot time debugging it against the code the compiler generated.
+
+I eventually got a working version, but I had to use registers r2 and r3 and I also had to do a lot more loading and storing.
+
+I used gcc -E to figure out what all the macros were for touch code.
+
+Other problems I had included writing the touched coordinates to overlapping memory locations on accident.
+I also had to add a "sub    sp, sp, #8" instruction to my touch code because for some reason the stack pointer for the inline asm was not behaving the same as the c code.
+
+
+Problems (Update):
+
+I also experienced problems once I got the DS to test on a real device.
+I had to change the addresses I was storing to in memory again. I think to fit the 32bit alignment.  Before I did this my program wouldn't even start.
+
+
+
+Code:
+
+My code is in arm7.c and atm9.c.
+
+In each file at the top there is a macro called "#define ccode" and by default it is commented out so that the more difficult to implement assembly code is what runs.
+If that macro for both files is uncommented then the c code will run.
+
+Use the build_c.bat or build_asm.bat script to build in windows.
+
+When running it should display something like the following on the upper screen:
+
+X: 123
+Y: 23
+By Puyan Lotfi (c)
+
+and if the assmebly version was compiled it should display:
+
+
+X: 123
+Y: 23
+By Puyan Lotfi (asm)

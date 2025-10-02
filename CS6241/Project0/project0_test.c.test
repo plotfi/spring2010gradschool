@@ -1,0 +1,53 @@
+
+
+int bar(int a)
+{
+    if (a > 1)
+    {
+        a = 90;
+    }
+    else if (a == 1)
+    {
+        a = 23;
+    }
+    else
+    {
+        a = 45;
+    }
+
+    while(--a)
+    {
+
+    }
+
+    return a;
+}
+
+void foo()
+{
+
+    int g = 3;
+
+    if (g > 1)
+    {
+        g = 10;
+    }
+    else
+    {
+        g = 45;
+    }
+
+    while(--g)
+    {
+
+    }
+
+}
+
+int main()
+{
+    foo();
+    bar(4);
+}
+
+

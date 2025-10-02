@@ -1,0 +1,35 @@
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/49/trunk/CS4803VGCD/lab3/lab3_shared
+END
+2Dconvolution_gold.cpp
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/49/trunk/CS4803VGCD/lab3/lab3_shared/2Dconvolution_gold.cpp
+END
+2Dconvolution.h
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/49/trunk/CS4803VGCD/lab3/lab3_shared/2Dconvolution.h
+END
+2Dconvolution.cu
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/49/trunk/CS4803VGCD/lab3/lab3_shared/2Dconvolution.cu
+END
+2Dconvolution_kernel.cu
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/49/trunk/CS4803VGCD/lab3/lab3_shared/2Dconvolution_kernel.cu
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/49/trunk/CS4803VGCD/lab3/lab3_shared/Makefile
+END

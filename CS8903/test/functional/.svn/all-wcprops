@@ -1,0 +1,137 @@
+K 25
+svn:wc:ra_dav:version-url
+V 46
+/svn/!svn/ver/123/trunk/CS8903/test/functional
+END
+basic_gotoloop.c.exe
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/123/trunk/CS8903/test/functional/basic_gotoloop.c.exe
+END
+basic_do.c.exe
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/123/trunk/CS8903/test/functional/basic_do.c.exe
+END
+emb_do.c
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/123/trunk/CS8903/test/functional/emb_do.c
+END
+runall.sh
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/123/trunk/CS8903/test/functional/runall.sh
+END
+emb_gotoloop.c
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/123/trunk/CS8903/test/functional/emb_gotoloop.c
+END
+basic_for_exitbreak.c
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/123/trunk/CS8903/test/functional/basic_for_exitbreak.c
+END
+basic_for.c
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/123/trunk/CS8903/test/functional/basic_for.c
+END
+build.sh
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/123/trunk/CS8903/test/functional/build.sh
+END
+basic_while.c.exe
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/123/trunk/CS8903/test/functional/basic_while.c.exe
+END
+emb_while_exitbreak.c
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/123/trunk/CS8903/test/functional/emb_while_exitbreak.c
+END
+emb_while.c
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/123/trunk/CS8903/test/functional/emb_while.c
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/123/trunk/CS8903/test/functional/Makefile
+END
+setjmp.c
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/123/trunk/CS8903/test/functional/setjmp.c
+END
+basic_do.c
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/123/trunk/CS8903/test/functional/basic_do.c
+END
+basic_gotoloop.c
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/123/trunk/CS8903/test/functional/basic_gotoloop.c
+END
+basic_for.c.exe
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/123/trunk/CS8903/test/functional/basic_for.c.exe
+END
+basic_longjmp.c
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/123/trunk/CS8903/test/functional/basic_longjmp.c
+END
+basic_while_exitbreak.c
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/123/trunk/CS8903/test/functional/basic_while_exitbreak.c
+END
+emb_for_exitbreak.c
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/123/trunk/CS8903/test/functional/emb_for_exitbreak.c
+END
+emb_for.c
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/123/trunk/CS8903/test/functional/emb_for.c
+END
+basic_while.c
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/123/trunk/CS8903/test/functional/basic_while.c
+END
+emb_while.c.exe
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/123/trunk/CS8903/test/functional/emb_while.c.exe
+END
